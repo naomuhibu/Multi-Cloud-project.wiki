@@ -1,6 +1,6 @@
 # Welcome to the Multi-Cloud-project wiki!
 
-## This is group project from Yoobee colleges Cloud Engineer course. And I am studying to use terraform for this cloud project.
+This is group project from Yoobee colleges Cloud Engineer course. And I am studying to use terraform for this cloud project.
 
 
 [Multi-Cloud Infrastructure migration report.pdf](https://github.com/user-attachments/files/21153341/Multi-Cloud.Infrastructure.migration.report.pdf)
