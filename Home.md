@@ -7,4 +7,4 @@ This is group project from Yoobee colleges Cloud Engineer course. And I am study
 
 
 
-<img width="1899" alt="Multi-Cloud project diagram2" src="https://github.com/user-attachments/assets/73be7477-fb8c-4943-ba35-1ecb8e03ee7e" />
+<img width="1899" alt="Multi-Cloud project diagram2" src="https://naomuhibu5.wordpress.com/wp-content/uploads/2025/10/multi-cloud-infrastructure-migration-report.pdf" />
